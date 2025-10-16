@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Kominiarki Sklep </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2369850443532061');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2369850443532061&ev=PageView&noscript=1"
+/></noscript></head>
+<body>
+    <header class="bg-dark py-5">
+        <div class="container px-4 px-lg-5 my-5">
+            <div class="text-center text-white">
+                <h1 class="display-4 fw-bolder">Twoja Tarcza na Wiatr i Mróz: Kolekcja Kominiarek na Każdą Aktywność</h1>
+                <p class="lead fw-normal text-white-50 mb-0"><h3></h3>
+
+<h4 style="color: #28a745; text-align: center; font-weight: bold;">🚚 Dostawa do Paczkomatu ZAWSZE GRATIS!</h4>
+
+<p>
+    Każdy zna tę historię. Zaczyna się, gdy pierwszy jesienny wiatr przenika przez kurtkę, a mróz szczypie w policzki. To opowieść o odwołanych planach i przygodach, które musiały poczekać na lepszą pogodę.
+</p>
+
+<p>
+    <strong>Ale to nie musi być Twoja historia.</strong>
+</p>
+
+<p>
+    Dlatego stworzyliśmy tę kolekcję. To nie są zwykłe kominiarki. To Twoja osobista tarcza, która pozwala napisać własne zakończenie. Druga skóra, dzięki której zimny wiatr staje się tylko tłem dla Twojej pasji, a nie przeszkodą.
+</p>
+
+<h4>Wybierz swoją. I dokończ tę opowieść na własnych warunkach.</h4></p>
+            </div>
+        </div>
+    </header>
+    <section class="py-5">
+        <div class="container px-4 px-lg-5 mt-5">
+            <div id="product-grid" class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+                </div>
+        </div>
+    </section><section class="py-5 border-top">
+    <div class="container px-4 px-lg-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <h2 class="text-center mb-4">Masz pytanie? Skontaktuj się z nami</h2>
+                <p class="text-center text-muted mb-4">Jeśli masz problem z zamówieniem lub chcesz o coś zapytać, wypełnij poniższy formularz. Odpowiemy najszybciej, jak to możliwe.</p>
+
+                <form action="https://formspree.io/f/xovkreeo" method="POST">
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Twój adres e-mail</label>
+                        <input id="email" type="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Twoja wiadomość</label>
+                        <textarea id="message" name="message" class="form-control" rows="4" required></textarea>
+                    </div>
+                    <div class="d-grid">
+                        <button class="btn btn-primary btn-lg" type="submit">Wyślij wiadomość</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+   <footer class="py-5 bg-dark">
+    <div class="container">
+        <p class="m-0 text-center text-white">Copyright &copy; Kominiarki Sklep 2025</p>
+        <p class="m-0 text-center text-white mt-2">
+            <a href="regulamin.html" class="text-white-50">Regulamin</a>
+            <span class="text-white-50 mx-2">|</span>
+            <a href="polityka-prywatnosci.html" class="text-white-50">Polityka Prywatności</a>
+        </p>
+    </div>
+</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const productGrid = document.getElementById('product-grid');
+            fetch('produkty.json')
+                .then(response => response.json())
+                .then(products => {
+                    products.forEach(product => {
+                        // Tworzymy link do podstrony produktu
+                        const productUrl = `produkt.html?id=${product.id}`;
+
+                        const productCard = `
+                            <div class="col mb-5">
+                                <div class="card h-100">
+                                    <a href="${productUrl}">
+                                        <img class="card-img-top" src="${product.zdjecia[0]}" alt="${product.nazwa}" />
+                                    </a>
+                                    <div class="card-body p-4">
+                                        <div class="text-center">
+                                            <h5 class="fw-bolder">${product.nazwa}</h5>
+                                            ${product.cena}
+                                        </div>
+                                    </div>
+                                    <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                        <div class="text-center">
+                                            <a class="btn btn-outline-dark mt-auto" href="${productUrl}">Zobacz produkt</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                        productGrid.innerHTML += productCard;
+                    });
+                });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+[
+{
+    "id": "produkt-1",
+    "nazwa": "Ciepła kominiarka zimowa z futerka Panda dla dzieci i dorosłych rozmiar L - czarna/biała",
+    "cena": "165 zł",
+    "opis": "Połączenie funkcjonalności ze świetnym designem. Wykonana z super miękkiego, podwójnego polaru, zapewnia pełną ochronę 360°. • 🐼 Uroczy Design • 🔥 Ekstremalne Ciepło • 🛡️ Ochrona 360° • 🔄 Wszechstronność 4w1 • ⛑️ Działa z Kaskiem. Materiał: 100% poliester, Rozmiar: L (50-58 cm). • 🚚 Dostawa do Paczkomatu GRATIS!",
+    "link_stripe": "https://buy.stripe.com/14AdRbdvGe3p6ID47f4ko1e",
+    "zdjecia": [
+      "produkty/produkt-1/images/zdjecie1.jpg",
+      "produkty/produkt-1/images/zdjecie2.jpg",
+      "produkty/produkt-1/images/zdjecie3.jpg"
+    ]
+  },
+ {
+    "id": "produkt-2",
+    "nazwa": "Ciepła kominiarka zimowa z futerka Panda dla dzieci i dorosłych rozmiar M - czarna/biała",
+    "cena": "159 zł",
+    "opis": "Połączenie funkcjonalności ze świetnym designem. Wykonana z super miękkiego, podwójnego polaru, zapewnia pełną ochronę 360°. • 🐼 Uroczy Design • 🔥 Ekstremalne Ciepło • 🛡️ Ochrona 360° • 🔄 Wszechstronność 4w1 • ⛑️ Działa z Kaskiem. Materiał: 100% poliester, Rozmiar: L (50-58 cm). • 🚚 Dostawa do Paczkomatu GRATIS!",
+    "link_stripe": "https://buy.stripe.com/7sY4gB4Za5wT4Av7jr4ko1g",
+    "zdjecia": [
+      "produkty/produkt-1/images/zdjecie1.jpg",
+      "produkty/produkt-1/images/zdjecie2.jpg",
+      "produkty/produkt-1/images/zdjecie3.jpg"
+    ]
+  },
+  {
+    "id": "produkt-3",
+    "nazwa": "Kominiarka sportowa z maską i filtrem New Velvet rower motor narty treking - czarna",
+    "cena": "129 zł",
+    "opis": "Twoja tarcza na mróz i smog. Niezawodna ochrona z wysokiej jakości polaru, idealna na rower, narty i do miasta. • 😷 Filtr z Węglem Aktywnym • 🔥 Ciepły Polar • 💨 Pełna Oddychalność • 🚴‍♂️🏂 Wszechstronne Zastosowanie. Materiał: polar, Rozmiar: uniwersalny. • 🚚 Dostawa do Paczkomatu GRATIS!",
+    "link_stripe": "https://buy.stripe.com/aFa3cxaju8J51oj1Z74ko1i",
+    "zdjecia": [
+      "produkty/produkt-3/images/zdjecie1.jpg",
+      "produkty/produkt-3/images/zdjecie2.jpg",
+      "produkty/produkt-3/images/zdjecie3.jpg",
+      "produkty/produkt-3/images/zdjecie4.jpg"
+    ]
+  },
+  {
+    "id": "produkt-4",
+    "nazwa": "Kominiarka sportowa wiatroszczelna ciepła z kapturem na rower motor treking - czarna",
+    "cena": "132 zł",
+    "opis": "Idealna ochrona dla aktywnych. Wiatroszczelna Lycra, ciepły polar i oddychająca siateczka zapewniają komfort w każdych warunkach. • 🌬️ Wiatroszczelna • 💨 Oddychająca • 🔥 Ciepła • ⛑️ Idealna pod kask • 🔄 Wszechstronna. Materiał: polar, lycra. Rozmiar: uniwersalny. • 🚚 Dostawa do Paczkomatu GRATIS!",
+    "link_stripe": "https://buy.stripe.com/eVq4gB9fq5wTeb57jr4ko1j",
+    "zdjecia": [
+      "produkty/produkt-4/images/zdjecie1.jpg"
+    ]
+  }
+]
